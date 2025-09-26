@@ -1,0 +1,7 @@
+{
+    "oldId": "oldchannel",
+    "newId": "newchannel",
+    "channelId": "@your_target_channel",
+    "botId": "@your_second_bot",
+    "destination": "channel"
+}
